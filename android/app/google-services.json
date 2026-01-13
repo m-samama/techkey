@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "276264473841",
+    "project_id": "gettechkey",
+    "storage_bucket": "gettechkey.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:276264473841:android:e78a8977e8e30d55988550",
+        "android_client_info": {
+          "package_name": "com.techkey.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBamEsFySj3fms9Rcs5KxmieWELMO295Xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
